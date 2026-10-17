@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Ehgezly.Application/Ehgezly.Application.csproj" />
+  <Project Path="Ehgezly.Domain/Ehgezly.Domain.csproj" />
+  <Project Path="Ehgezly.Infrastructure/Ehgezly.Infrastructure.csproj" />
+  <Project Path="Ehgezly/Ehgezly.API.csproj" />
+</Solution>
