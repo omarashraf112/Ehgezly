@@ -12,10 +12,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <Folder Include="Data\" />
-    <Folder Include="Identity\" />
     <Folder Include="Payment\" />
-    <Folder Include="Repositories\" />
   </ItemGroup>
 
   <ItemGroup>
