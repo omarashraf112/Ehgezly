@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace Ehgezly.Infrastructure.Data
+namespace Ehgezly.Domain.Data
 {
     public class RolesName
     {

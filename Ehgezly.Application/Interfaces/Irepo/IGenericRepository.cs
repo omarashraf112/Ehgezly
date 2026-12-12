@@ -10,7 +10,7 @@ namespace Ehgezly.Application.Interfaces.Irepo
         Task<T> GetByIdAsync(Guid id);
         Task<IEnumerable<T>> GetAllAsync();
         Task AddAsync(T entity);
-        Task<T> FindAsync(Expression<Func<T, bool>> predicate);
+        Task<List<T>> FindAsync(Expression<Func<T, bool>> predicate);
         void Update(T entity);
         void Delete(T entity);
     }

@@ -1,7 +1,7 @@
 ﻿using Ehgezly.Application.DTOs.Identity;
 using Ehgezly.Application.Interfaces.Iserv;
+using Ehgezly.Domain.Data;
 using Ehgezly.Domain.Models;
-using Ehgezly.Infrastructure.Data;
 using Microsoft.AspNetCore.Identity;
 
 namespace Ehgezly.Application.Services

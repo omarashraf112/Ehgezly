@@ -10,8 +10,8 @@ namespace Ehgezly.Infrastructure.Repositories
 {
     public  class GenericRepositort<T> : IGenericRepository<T> where T : class
     {
-        private readonly ApplicationDBContext _context;
-        private readonly DbSet<T> _dbSet;
+        protected readonly ApplicationDBContext _context;
+        protected readonly DbSet<T> _dbSet;
         public GenericRepositort(ApplicationDBContext context )
         {
             this._context = context;
@@ -29,9 +29,9 @@ namespace Ehgezly.Infrastructure.Repositories
         {
             await _dbSet.AddAsync(entity);
         }
-        public async Task<T> FindAsync(Expression<Func<T, bool>> predicate)
+        public async Task<List<T>> FindAsync(Expression<Func<T, bool>> predicate)
         {
-            return await _dbSet.FirstOrDefaultAsync(predicate);
+            return await _dbSet.Where(predicate).ToListAsync();
         }
         public void Update(T entity)
         {

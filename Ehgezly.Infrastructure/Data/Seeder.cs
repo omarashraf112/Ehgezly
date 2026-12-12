@@ -1,4 +1,5 @@
-﻿using Ehgezly.Domain.Models;
+﻿using Ehgezly.Domain.Data;
+using Ehgezly.Domain.Models;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.Extensions.Configuration;
 using System;
