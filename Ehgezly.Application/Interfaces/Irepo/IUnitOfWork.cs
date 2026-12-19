@@ -7,7 +7,7 @@ namespace Ehgezly.Application.Interfaces.Irepo
 {
     public interface IUnitOfWork 
     {
-        IGenericRepository<Branch> BranchRepository { get; }
+        IbranchRepository BranchRepository { get; }
         IGenericRepository<Court> CourtRepository { get;  }
         IGenericRepository<Payment> PaymentRepository { get; }
         IGenericRepository<Review> ReviewRepository { get;  }

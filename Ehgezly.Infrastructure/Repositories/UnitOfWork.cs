@@ -10,12 +10,12 @@ namespace Ehgezly.Infrastructure.Repositories
     public class UnitOfWork : IUnitOfWork
     {
         private readonly ApplicationDBContext _context;
-        public IGenericRepository<Branch> BranchRepository { get; private set; }
+        public IbranchRepository BranchRepository { get; private set; }
         public IGenericRepository<Court> CourtRepository { get; private set; }
         public IGenericRepository<Payment> PaymentRepository { get; private set; }
         public IGenericRepository<Review> ReviewRepository { get; private set; }
         public IBookingRepository BookingRepository { get; private set; }
-        public UnitOfWork(IGenericRepository<Branch> branchRepository,
+        public UnitOfWork(IbranchRepository branchRepository,
                         IGenericRepository<Court> courtRepository,
                         IGenericRepository<Payment> paymentRepository,
                         IGenericRepository<Review> reviewRepository,
