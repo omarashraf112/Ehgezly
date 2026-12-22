@@ -57,7 +57,9 @@ builder.Services.AddAuthorization();
 // Repositories + Unit of Work
 builder.Services.AddScoped(typeof(IGenericRepository<>), typeof(GenericRepositort<>));
 builder.Services.AddScoped<IBookingRepository, BookingRepository>();
+builder.Services.AddScoped<IbranchRepository, BranchRepository>();
 builder.Services.AddScoped<IUnitOfWork, UnitOfWork>();
+
 
 // Services
 builder.Services.AddScoped<ITokenService, TokenService>();
