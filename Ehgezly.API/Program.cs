@@ -5,6 +5,7 @@ using Ehgezly.Domain.Models;
 using Ehgezly.Infrastructure.Data;
 using Ehgezly.Infrastructure.Identity;
 using Ehgezly.Infrastructure.Repositories;
+using Ehgezly.Infrastructure.Service;
 using FluentValidation;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.AspNetCore.Identity;
@@ -64,6 +65,8 @@ builder.Services.AddScoped<IUnitOfWork, UnitOfWork>();
 // Services
 builder.Services.AddScoped<ITokenService, TokenService>();
 builder.Services.AddScoped<IAuthService, AuthService>();
+builder.Services.AddScoped<ICurrentuser, CurrentUser>();
+
 
 // Validators (scans the whole Application assembly)
 builder.Services.AddValidatorsFromAssembly(typeof(AuthService).Assembly);
@@ -71,6 +74,7 @@ builder.Services.AddValidatorsFromAssembly(typeof(AuthService).Assembly);
 // Swagger (Swashbuckle only)
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
+builder.Services.AddHttpContextAccessor(); // Add IHttpContextAccessor to the DI container
 
 // ---------- Pipeline ----------
 var app = builder.Build();
