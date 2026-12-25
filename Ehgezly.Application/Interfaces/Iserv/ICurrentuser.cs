@@ -7,6 +7,6 @@ namespace Ehgezly.Application.Interfaces.Iserv
 {
     public interface ICurrentuser
     {
-        Task<ApplicationUser?> GetCurrentUserAsync(Guid userId);
+        public string? UserId { get; }
     }
 }
