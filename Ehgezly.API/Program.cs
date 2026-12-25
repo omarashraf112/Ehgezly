@@ -66,6 +66,7 @@ builder.Services.AddScoped<IUnitOfWork, UnitOfWork>();
 builder.Services.AddScoped<ITokenService, TokenService>();
 builder.Services.AddScoped<IAuthService, AuthService>();
 builder.Services.AddScoped<ICurrentuser, CurrentUser>();
+builder.Services.AddScoped<IBranchService, BranchService>();
 
 
 // Validators (scans the whole Application assembly)
